@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M. Dinesh Kumar — AI/ML Engineer | Generative AI Specialist</title>
+  <meta name="description"
+    content="Portfolio of M. Dinesh Kumar — AI/ML Engineer specializing in Generative AI, NLP, Computer Vision, ASR, and production-grade AI systems." />
+  <meta name="keywords" content="AI Engineer, ML Engineer, NLP, Computer Vision, Generative AI, LLM, RAG, Portfolio" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+  <!-- Background Pattern -->
+  <canvas id="neural-canvas"></canvas>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon"><i class="fas fa-brain"></i></span>
+        <span>DK<span class="logo-dot">.</span></span>
+      </a>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#about" data-section="about">About</a></li>
+        <li><a href="#skills" data-section="skills">Skills</a></li>
+        <li><a href="#experience" data-section="experience">Experience</a></li>
+        <li><a href="#projects" data-section="projects">Projects</a></li>
+        <li><a href="#education" data-section="education">Education</a></li>
+        <li><a href="#contact" data-section="contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="theme-icon-dark"></i>
+          <i class="fas fa-sun" id="theme-icon-light"></i>
+        </button>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fas fa-robot"></i> Open to Opportunities</div>
+      <h1 class="hero-title">M. Dinesh <span class="gradient-text">Kumar</span></h1>
+      <p class="hero-role">
+        <span id="typed-text"></span><span class="cursor">|</span>
+      </p>
+      <p class="hero-tagline">Building production-grade AI systems for vision, language, and voice applications</p>
+      <div class="hero-contact-info">
+        <a href="mailto:dineshkumarmsh@gmail.com" class="hero-contact-link">
+          <i class="fas fa-envelope"></i> dineshkumarmsh@gmail.com
+        </a>
+        <a href="tel:+917904036033" class="hero-contact-link">
+          <i class="fas fa-phone"></i> +91 7904036033
+        </a>
+      </div>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary"><i class="fas fa-rocket"></i> View Projects</a>
+        <a href="https://www.linkedin.com/in/dineshkumar-m-ab9974240/" target="_blank" rel="noopener" class="btn btn-outline"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+        <a href="https://github.com/DevDineshh" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fab fa-github"></i> GitHub</a>
+        <a href="#contact" class="btn btn-ghost"><i class="fas fa-paper-plane"></i> Contact Me</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-count="14">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">AI Projects</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-count="30">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Technologies</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number" data-count="5">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">AI Domains</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fas fa-user-astronaut"></i> About Me</span>
+        <h2 class="section-title">Profile <span class="gradient-text">Overview</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            AI/ML Engineer with <strong>3+ years of experience</strong> in Python, Machine Learning, Deep Learning,
+            NLP, and Generative AI. Specialized in <strong>industrial computer vision</strong>, CNN-based image
+            classification, <strong>Agentic AI</strong>, LLM fine-tuning, and <strong>Retrieval-Augmented Generation
+              (RAG)</strong> for SaaS, UCaaS, and CCaaS platforms.
+          </p>
+          <p>
+            Proven ability to build and deploy <strong>production-grade AI systems</strong> for image, text, and voice
+            applications that deliver measurable business impact.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fas fa-eye"></i></div>
+              <div><strong>Computer Vision</strong><br><span>Industrial defect detection, robotic inspection</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fas fa-comments"></i></div>
+              <div><strong>NLP & LLMs</strong><br><span>RAG systems, fine-tuning, conversational AI</span></div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fas fa-microphone-alt"></i></div>
+              <div><strong>Voice AI</strong><br><span>STT, TTS, speaker diarization, wake words</span></div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fas fa-cogs"></i></div>
+              <div><strong>Production Systems</strong><br><span>FastAPI, Docker, CI/CD, real-time inference</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual reveal">
+          <div class="code-window">
+            <div class="code-header">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="code-filename">dinesh_kumar.py</span>
+            </div>
+            <pre class="code-body"><code><span class="kw">class</span> <span class="cls">DineshKumar</span>(<span class="cls">AIEngineer</span>):
+    <span class="kw">def</span> <span class="fn">__init__</span>(<span class="arg">self</span>):
+        <span class="arg">self</span>.name = <span class="str">"M. Dinesh Kumar"</span>
+        <span class="arg">self</span>.role = <span class="str">"AI/ML Engineer"</span>
+        <span class="arg">self</span>.focus = [
+            <span class="str">"Generative AI"</span>,
+            <span class="str">"Computer Vision"</span>,
+            <span class="str">"NLP &amp; LLMs"</span>,
+            <span class="str">"Voice AI"</span>,
+        ]
+        <span class="arg">self</span>.stack = {
+            <span class="str">"lang"</span>: <span class="str">"Python"</span>,
+            <span class="str">"dl"</span>: [<span class="str">"PyTorch"</span>, <span class="str">"TF"</span>],
+            <span class="str">"deploy"</span>: [<span class="str">"FastAPI"</span>, <span class="str">"Docker"</span>],
+        }
+
+    <span class="kw">def</span> <span class="fn">build</span>(<span class="arg">self</span>, idea):
+        <span class="kw">return</span> <span class="arg">self</span>.deploy(
+            <span class="arg">self</span>.train(<span class="arg">self</span>.research(idea))
+        )  <span class="cmt"># 🚀 production-ready</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fas fa-layer-group"></i> Technical Skills</span>
+        <h2 class="section-title">Core <span class="gradient-text">Expertise</span></h2>
+      </div>
+      <div class="skills-grid">
+        <!-- 1 -->
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-code"></i></div>
+          <h3>Programming & Data</h3>
+          <div class="skill-badges">
+            <span class="badge">Python</span><span class="badge">NumPy</span><span class="badge">Pandas</span><span
+              class="badge">Scikit-learn</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="95"></div>
+          </div>
+        </div>
+        <!-- 2 -->
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-brain"></i></div>
+          <h3>Deep Learning & AI</h3>
+          <div class="skill-badges">
+            <span class="badge">PyTorch</span><span class="badge">TensorFlow</span><span class="badge">Keras</span><span
+              class="badge">CNN</span><span class="badge">RNN</span><span class="badge">LSTM</span><span
+              class="badge">Transformers</span><span class="badge">Transfer Learning</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="92"></div>
+          </div>
+        </div>
+        <!-- 3 -->
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+          <h3>Generative AI & LLMs</h3>
+          <div class="skill-badges">
+            <span class="badge badge-accent">OpenAI GPT</span><span class="badge badge-accent">LLaMA 3</span><span
+              class="badge badge-accent">BERT</span><span class="badge badge-accent">T5</span><span
+              class="badge badge-accent">PEFT (LoRA, QLoRA)</span><span class="badge badge-accent">Prompt
+              Engineering</span><span class="badge badge-accent">Instruction Tuning</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="93"></div>
+          </div>
+        </div>
+        <!-- 4 -->
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-diagram-project"></i></div>
+          <h3>RAG & Agentic AI</h3>
+          <div class="skill-badges">
+            <span class="badge badge-green">LangChain</span><span class="badge badge-green">LlamaIndex</span><span
+              class="badge badge-green">LangGraph</span><span class="badge badge-green">FAISS</span><span
+              class="badge badge-green">ChromaDB</span><span class="badge badge-green">OpenAI Agent SDK</span><span
+              class="badge badge-green">Fast MCP</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="90"></div>
+          </div>
+        </div>
+        <!-- 5 -->
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-eye"></i></div>
+          <h3>Computer Vision</h3>
+          <div class="skill-badges">
+            <span class="badge badge-pink">OpenCV</span><span class="badge badge-pink">YOLOv8</span><span
+              class="badge badge-pink">PaddleOCR</span><span class="badge badge-pink">PyTesseract</span><span
+              class="badge badge-pink">LayoutLM</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="91"></div>
+          </div>
+        </div>
+        <!-- 6 -->
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-headset"></i></div>
+          <h3>Voice AI</h3>
+          <div class="skill-badges">
+            <span class="badge badge-cyan">Whisper STT</span><span class="badge badge-cyan">Coqui TTS</span><span
+              class="badge badge-cyan">Speaker Diarization</span><span class="badge badge-cyan">Wake Word
+              Detection</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="88"></div>
+          </div>
+        </div>
+        <!-- 7 -->
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-server"></i></div>
+          <h3>Backend & APIs</h3>
+          <div class="skill-badges">
+            <span class="badge">FastAPI</span><span class="badge">Flask</span><span class="badge">REST APIs</span><span
+              class="badge">WebSockets</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="89"></div>
+          </div>
+        </div>
+        <!-- 8 -->
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-cloud"></i></div>
+          <h3>Cloud, DB & DevOps</h3>
+          <div class="skill-badges">
+            <span class="badge">MySQL</span><span class="badge">Oracle SQL</span><span class="badge">Redis</span><span
+              class="badge">AWS</span><span class="badge">Azure</span><span class="badge">Docker</span><span
+              class="badge">Git/GitHub</span><span class="badge">CI/CD</span>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-fill" data-width="85"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fas fa-briefcase"></i> Experience</span>
+        <h2 class="section-title">Professional <span class="gradient-text">Journey</span></h2>
+      </div>
+      <div class="timeline">
+        <!-- Exp 1 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="fas fa-laptop-code"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Freelance AI/ML Engineer</h3>
+                <h4 class="timeline-company"><i class="fas fa-map-marker-alt"></i> Remote</h4>
+              </div>
+              <span class="timeline-date">Oct 2024 — Dec 2025</span>
+            </div>
+            <ul class="timeline-list">
+              <li><i class="fas fa-check-circle"></i> Built AI defect detection system integrated with robotic
+                inspection for manufacturing environments</li>
+              <li><i class="fas fa-check-circle"></i> Deployed CNN models with TensorFlow + OpenCV pipelines for
+                real-time visual quality inspection</li>
+              <li><i class="fas fa-check-circle"></i> Automated inspection reporting with MySQL-based traceability and
+                dashboard analytics</li>
+            </ul>
+            <div class="timeline-techs">
+              <span>TensorFlow</span><span>OpenCV</span><span>CNN</span><span>MySQL</span><span>Python</span>
+            </div>
+          </div>
+        </div>
+        <!-- Exp 2 -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"><i class="fas fa-building"></i></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div>
+                <h3>NLP / Generative AI Engineer</h3>
+                <h4 class="timeline-company"><i class="fas fa-building"></i> Vectone Software Solution Pvt Ltd</h4>
+              </div>
+              <span class="timeline-date">Jul 2022 — Sep 2024</span>
+            </div>
+            <ul class="timeline-list">
+              <li><i class="fas fa-check-circle"></i> Built LLM conversational systems using GPT + RAG for enterprise
+                SaaS and UCaaS platforms</li>
+              <li><i class="fas fa-check-circle"></i> Fine-tuned BERT and LLaMA 3 for domain-specific NLP tasks with
+                PEFT techniques</li>
+              <li><i class="fas fa-check-circle"></i> Built multi-modal voice AI services including STT, TTS, and
+                speaker diarization</li>
+              <li><i class="fas fa-check-circle"></i> Developed production pipelines with FastAPI, Docker, and Azure for
+                scalable AI deployment</li>
+              <li><i class="fas fa-check-circle"></i> Implemented Agentic AI and MCP integrations for autonomous AI
+                workflows</li>
+            </ul>
+            <div class="timeline-techs">
+              <span>GPT</span><span>LLaMA
+                3</span><span>BERT</span><span>RAG</span><span>FastAPI</span><span>Docker</span><span>Azure</span><span>Whisper</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fas fa-flask"></i> Projects</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Work</span></h2>
+      </div>
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all"><i class="fas fa-th"></i> All</button>
+        <button class="filter-btn" data-filter="vision"><i class="fas fa-eye"></i> Vision</button>
+        <button class="filter-btn" data-filter="nlp"><i class="fas fa-comments"></i> NLP</button>
+        <button class="filter-btn" data-filter="voice"><i class="fas fa-microphone-alt"></i> Voice</button>
+        <button class="filter-btn" data-filter="agentic"><i class="fas fa-robot"></i> Agentic AI</button>
+      </div>
+      <div class="projects-grid">
+
+        <!-- P1: Automotive Robotic Inspection AI -->
+        <div class="project-card reveal" data-category="vision">
+          <div class="project-image proj-grad-1">
+            <div class="project-icon-large"><i class="fas fa-industry"></i></div>
+            <span class="project-category-badge"><i class="fas fa-eye"></i> Vision</span>
+          </div>
+          <div class="project-info">
+            <h3>Automotive Robotic Inspection AI</h3>
+            <div class="project-detail">
+              <p><strong>Problem:</strong> Manual quality inspection in automotive manufacturing is slow, inconsistent,
+                and prone to human error.</p>
+              <p><strong>Solution:</strong> Built an AI-powered defect detection system integrated with robotic arms for
+                automated visual inspection of automotive parts.</p>
+              <p><strong>Impact:</strong> 95% defect detection accuracy. Reduced inspection time by 70% compared to
+                manual processes.</p>
+            </div>
+            <div class="project-techs">
+              <span>TensorFlow</span><span>OpenCV</span><span>CNN</span><span>YOLOv8</span><span>MySQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- P2: Agentic AI Systems -->
+        <div class="project-card reveal" data-category="agentic">
+          <div class="project-image proj-grad-2">
+            <div class="project-icon-large"><i class="fas fa-robot"></i></div>
+            <span class="project-category-badge"><i class="fas fa-robot"></i> Agentic</span>
+          </div>
+          <div class="project-info">
+            <h3>Agentic AI Systems</h3>
+            <div class="project-detail">
+              <p><strong>Problem:</strong> Complex business workflows require multi-step reasoning and tool
+                orchestration beyond simple chatbots.</p>
+              <p><strong>Solution:</strong> Developed autonomous AI agents using OpenAI Agent SDK and MCP protocol for
+                task planning, tool calling, and self-correcting execution.</p>
+              <p><strong>Impact:</strong> Enabled fully autonomous document processing, data retrieval, and report
+                generation workflows.</p>
+            </div>
+            <div class="project-techs">
+              <span>OpenAI Agent SDK</span><span>Fast MCP</span><span>LangChain</span><span>Python</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- P3: LangGraph Autonomous Chatbot -->
+        <div class="project-card reveal" data-category="agentic">
+          <div class="project-image proj-grad-3">
+            <div class="project-icon-large"><i class="fas fa-diagram-project"></i></div>
+            <span class="project-category-badge"><i class="fas fa-robot"></i> Agentic</span>
+          </div>
+          <div class="project-info">
+            <h3>LangGraph Autonomous Chatbot</h3>
+            <div class="project-detail">
+              <p><strong>Problem:</strong> Traditional chatbots lack multi-step reasoning and state management for
+                complex conversations.</p>
+              <p><strong>Solution:</strong> Built a stateful conversational agent using LangGraph with conditional
+                branching, memory, and tool-use capabilities.</p>
+              <p><strong>Impact:</strong> 40% improvement in task-completion rates for complex multi-turn queries.</p>
+            </div>
+            <div class="project-techs">
+              <span>LangGraph</span><span>LangChain</span><span>GPT-4</span><span>FastAPI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- P4: LLaMA 3 Fine-Tuning -->
+        <div class="project-card reveal" data-category="nlp">
+          <div class="project-image proj-grad-4">
+            <div class="project-icon-large"><i class="fas fa-microchip"></i></div>
+            <span class="project-category-badge"><i class="fas fa-comments"></i> NLP</span>
+          </div>
+          <div class="project-info">
+            <h3>LLaMA 3 Fine-Tuning</h3>
+            <div class="project-detail">
+              <p><strong>Problem:</strong> General-purpose LLMs lack domain-specific knowledge for enterprise customer
+                support scenarios.</p>
+              <p><strong>Solution:</strong> Fine-tuned LLaMA 3 using QLoRA and instruction tuning on domain-specific
+                datasets for specialized conversational AI.</p>
+              <p><strong>Impact:</strong> 35% improvement in domain-specific response accuracy with 4x reduced GPU
+                memory usage.</p>
+            </div>
+            <div class="project-techs">
+              <span>LLaMA 3</span><span>QLoRA</span><span>PEFT</span><span>HuggingFace</span><span>PyTorch</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- P5: Conversational AI Chatbot -->
+        <div class="project-card reveal" data-category="nlp">
+          <div class="project-image proj-grad-5">
+            <div class="project-icon-large"><i class="fas fa-message"></i></div>
+            <span class="project-category-badge"><i class="fas fa-comments"></i> NLP</span>
+          </div>
+          <div class="project-info">
+            <h3>Conversational AI Chatbot</h3>
+            <div class="project-detail">
+              <p><strong>Problem:</strong> Customer support teams overwhelmed with repetitive queries, leading to long
+                response times.</p>
+              <p><strong>Solution:</strong> Developed an LLM-powered chatbot using GPT with context-aware dialogue
+                management and intent classification.</p>
+              <p><strong>Impact:</strong> Resolved 60% of support queries autonomously, reducing average response time
+                from 15 min to under 30 sec.</p>
+            </div>
+            <div class="project-techs">
+              <span>GPT</span><span>LangChain</span><span>FastAPI</span><span>Redis</span><span>WebSockets</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- P6: Enterprise RAG Chatbot -->
+        <div class="project-card reveal" data-category="nlp">
+          <div class="project-image proj-grad-6">
+            <div class="project-icon-large"><i class="fas fa-database"></i></div>
+            <span class="project-category-badge"><i class="fas fa-comments"></i> NLP</span>
+          </div>
+          <div class="project-info">
+            <h3>Enterprise RAG Chatbot</h3>
+            <div class="project-detail">
+              <p><strong>Problem:</strong> Enterprise teams struggle to find answers across thousands of internal
+                documents and knowledge bases.</p>
+              <p><strong>Solution:</strong> Built a RAG chatbot with hybrid vector search across 50K+ documents using
+                FAISS and ChromaDB with GPT-4 generation.</p>
+              <p><strong>Impact:</strong> 94% answer accuracy on domain-specific queries. Reduced information lookup
+                time by 80%.</p>
+            </div>
+            <div class="project-techs">
+              <span>LangChain</span><span>FAISS</span><span>ChromaDB</span><span>GPT-4</span><span>FastAPI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- P8: Voice-Enabled AI (CCaaS) -->
+        <div class="project-card reveal" data-category="voice">
+          <div class="project-image proj-grad-8">
+            <div class="project-icon-large"><i class="fas fa-phone-volume"></i></div>
+            <span class="project-category-badge"><i class="fas fa-microphone-alt"></i> Voice</span>
+          </div>
+          <div class="project-info">
+            <h3>Voice-Enabled AI (CCaaS)</h3>
+            <div class="project-detail">
+              <p><strong>Problem:</strong> Contact centers need real-time voice-based AI assistants for customer
+                interactions at scale.</p>
+              <p><strong>Solution:</strong> Built a full-duplex voice AI pipeline with Whisper STT, LLM response
+                generation, and Coqui TTS for real-time conversations.</p>
+              <p><strong>Impact:</strong> Sub-2s end-to-end latency. Deployed for live customer calls handling 1K+ daily
+                interactions.</p>
+            </div>
+            <div class="project-techs">
+              <span>Whisper</span><span>Coqui TTS</span><span>WebSockets</span><span>FastAPI</span><span>Docker</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- P9: Smart Speaker System -->
+        <div class="project-card reveal" data-category="voice">
+          <div class="project-image proj-grad-9">
+            <div class="project-icon-large"><i class="fas fa-volume-high"></i></div>
+            <span class="project-category-badge"><i class="fas fa-microphone-alt"></i> Voice</span>
+          </div>
+          <div class="project-info">
+            <h3>Smart Speaker System</h3>
+            <div class="project-detail">
+              <p><strong>Problem:</strong> Need for a voice-activated assistant that works with custom wake words and
+                offline capabilities.</p>
+              <p><strong>Solution:</strong> Built a smart speaker system with custom wake word detection, on-device STT,
+                and LLM-powered response generation.</p>
+              <p><strong>Impact:</strong> 97% wake word detection accuracy. Sub-500ms wake word response latency.</p>
+            </div>
+            <div class="project-techs">
+              <span>Wake Word Detection</span><span>Whisper</span><span>TTS</span><span>Python</span><span>Edge
+                AI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- P10: Meeting Intelligence Platform -->
+        <div class="project-card reveal" data-category="voice">
+          <div class="project-image proj-grad-10">
+            <div class="project-icon-large"><i class="fas fa-users-rectangle"></i></div>
+            <span class="project-category-badge"><i class="fas fa-microphone-alt"></i> Voice</span>
+          </div>
+          <div class="project-info">
+            <h3>Meeting Intelligence Platform</h3>
+            <div class="project-detail">
+              <p><strong>Problem:</strong> Important meeting insights, action items, and decisions are lost without
+                accurate transcription and analysis.</p>
+              <p><strong>Solution:</strong> Built a meeting intelligence system with real-time transcription, speaker
+                attribution, summarization, and action item extraction.</p>
+              <p><strong>Impact:</strong> Automated meeting notes for 500+ weekly meetings. 92% action item extraction
+                accuracy.</p>
+            </div>
+            <div class="project-techs">
+              <span>Whisper</span><span>Speaker Diarization</span><span>GPT</span><span>FastAPI</span><span>React</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- P11: Speech Diarization System -->
+        <div class="project-card reveal" data-category="voice">
+          <div class="project-image proj-grad-11">
+            <div class="project-icon-large"><i class="fas fa-user-group"></i></div>
+            <span class="project-category-badge"><i class="fas fa-microphone-alt"></i> Voice</span>
+          </div>
+          <div class="project-info">
+            <h3>Speech Diarization System</h3>
+            <div class="project-detail">
+              <p><strong>Problem:</strong> Multi-speaker audio recordings need accurate speaker identification and
+                segmentation for analytics.</p>
+              <p><strong>Solution:</strong> Implemented speaker diarization using PyAnnote with embedding-based
+                clustering for multi-speaker audio segmentation.</p>
+              <p><strong>Impact:</strong> 90% DER (Diarization Error Rate) improvement over baseline. Supports 10+
+                concurrent speakers.</p>
+            </div>
+            <div class="project-techs">
+              <span>PyAnnote</span><span>Speaker Embeddings</span><span>Clustering</span><span>Python</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- P12: STT Pipeline -->
+        <div class="project-card reveal" data-category="voice">
+          <div class="project-image proj-grad-12">
+            <div class="project-icon-large"><i class="fas fa-file-audio"></i></div>
+            <span class="project-category-badge"><i class="fas fa-microphone-alt"></i> Voice</span>
+          </div>
+          <div class="project-info">
+            <h3>STT Pipeline</h3>
+            <div class="project-detail">
+              <p><strong>Problem:</strong> Need for a robust, low-latency speech-to-text system supporting multiple
+                audio formats and languages.</p>
+              <p><strong>Solution:</strong> Built a production STT pipeline using Whisper with streaming support, noise
+                reduction, and multi-language transcription.</p>
+              <p><strong>Impact:</strong> &lt;5% WER on clean speech. Real-time factor of 0.3x (3x faster than
+                real-time).</p>
+            </div>
+            <div class="project-techs">
+              <span>Whisper</span><span>Wav2Vec</span><span>FastAPI</span><span>WebSockets</span><span>Docker</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- P13: TTS System -->
+        <div class="project-card reveal" data-category="voice">
+          <div class="project-image proj-grad-13">
+            <div class="project-icon-large"><i class="fas fa-waveform-lines"></i></div>
+            <span class="project-category-badge"><i class="fas fa-microphone-alt"></i> Voice</span>
+          </div>
+          <div class="project-info">
+            <h3>TTS System</h3>
+            <div class="project-detail">
+              <p><strong>Problem:</strong> Generic TTS voices lack naturalness and brand-specific voice identity for
+                customer-facing applications.</p>
+              <p><strong>Solution:</strong> Built a custom text-to-speech system using Coqui TTS with voice cloning and
+                prosody control for natural-sounding output.</p>
+              <p><strong>Impact:</strong> MOS score of 4.2/5 for naturalness. 200ms average latency for sentence-level
+                synthesis.</p>
+            </div>
+            <div class="project-techs">
+              <span>Coqui TTS</span><span>Voice Cloning</span><span>FastAPI</span><span>Python</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- P14: E-Commerce Intelligence Platform -->
+        <div class="project-card reveal" data-category="nlp">
+          <div class="project-image proj-grad-14">
+            <div class="project-icon-large"><i class="fas fa-cart-shopping"></i></div>
+            <span class="project-category-badge"><i class="fas fa-comments"></i> NLP</span>
+          </div>
+          <div class="project-info">
+            <h3>E-Commerce Intelligence Platform</h3>
+            <div class="project-detail">
+              <p><strong>Problem:</strong> E-commerce businesses lack AI-driven insights from customer reviews, product
+                data, and sales patterns.</p>
+              <p><strong>Solution:</strong> Built an NLP-powered analytics platform with sentiment analysis, product
+                classification, and recommendation engine.</p>
+              <p><strong>Impact:</strong> 25% increase in product discovery. Automated categorization of 100K+ products.
+              </p>
+            </div>
+            <div class="project-techs">
+              <span>BERT</span><span>Transformers</span><span>Scikit-learn</span><span>FastAPI</span><span>Redis</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fas fa-graduation-cap"></i> Education & Certification</span>
+        <h2 class="section-title">Academic <span class="gradient-text">Background</span></h2>
+      </div>
+      <div class="edu-grid">
+        <div class="edu-card reveal">
+          <div class="edu-icon"><i class="fas fa-university"></i></div>
+          <div class="edu-content">
+            <h3>Bachelor of Engineering</h3>
+            <h4>Electronics and Communication Engineering</h4>
+            <p class="edu-institution"><i class="fas fa-landmark"></i> Gnanamani College of Engineering</p>
+            <span class="edu-year">Graduated 2020</span>
+          </div>
+        </div>
+        <div class="edu-card reveal">
+          <div class="edu-icon"><i class="fas fa-certificate"></i></div>
+          <div class="edu-content">
+            <h3>Full Stack Developer</h3>
+            <h4>Professional Certification</h4>
+            <p class="edu-institution"><i class="fas fa-building-columns"></i> Besant Technologies</p>
+            <span class="edu-year">Completed 2022</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag"><i class="fas fa-envelope-open-text"></i> Contact</span>
+        <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-subtitle">Let's build AI systems together. Have a project or opportunity? I'd love to hear
+          from you.</p>
+      </div>
+      <div class="contact-grid">
+        <form id="contact-form" class="contact-form reveal">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="c-name"><i class="fas fa-user"></i> Name</label>
+              <input type="text" id="c-name" name="name" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <label for="c-email"><i class="fas fa-envelope"></i> Email</label>
+              <input type="email" id="c-email" name="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="c-subject"><i class="fas fa-tag"></i> Subject</label>
+            <input type="text" id="c-subject" name="subject" placeholder="Project Discussion / Job Opportunity" />
+          </div>
+          <div class="form-group">
+            <label for="c-message"><i class="fas fa-comment-dots"></i> Message</label>
+            <textarea id="c-message" name="message" rows="5" placeholder="Tell me about your project or opportunity..."
+              required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+        <div class="contact-info reveal">
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:dineshkumarmsh@gmail.com">dineshkumarmsh@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:+917904036033">+91 7904036033</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <h4>LinkedIn</h4>
+              <a href="https://www.linkedin.com/in/dineshkumar-m-ab9974240/" target="_blank" rel="noopener">linkedin.com/in/dineshkumar-m</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <h4>GitHub</h4>
+              <a href="https://github.com/DevDineshh" target="_blank" rel="noopener">github.com/DevDineshh</a>
+            </div>
+          </div>
+          <div class="contact-cta">
+            <i class="fas fa-handshake"></i>
+            <p><strong>Let's build AI systems together!</strong><br>Open to freelance projects, full-time roles, and
+              research collaborations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p class="footer-logo"><i class="fas fa-brain"></i> M. Dinesh Kumar</p>
+        <p class="footer-text">AI/ML Engineer · Generative AI Specialist</p>
+        <div class="footer-socials">
+          <a href="mailto:dineshkumarmsh@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://www.linkedin.com/in/dineshkumar-m-ab9974240/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/DevDineshh" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        </div>
+        <p class="footer-copyright">&copy; 2026 M. Dinesh Kumar. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

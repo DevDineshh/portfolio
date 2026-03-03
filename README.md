@@ -5,6 +5,9 @@
 📧 dineshkumarmsh@gmail.com | 📱 +91 7904036033
 
 ---
+**Portfolio link :https://devdineshh.github.io/portfolio/**
+
+---
 
 ## 🚀 About Me
 Experience in Python, Machine Learning, Deep Learning, NLP, and Generative AI. I specialize in industrial computer vision, LLM fine-tuning, Retrieval-Augmented Generation (RAG), and Agentic AI systems. Passionate about building production-ready AI systems for image, text, and voice applications.
